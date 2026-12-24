@@ -174,6 +174,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to suggest a repository or correction.
 | [localsend/localsend](https://github.com/localsend/localsend) | An open-source cross-platform alternative to AirDrop | [Apache-2.0](https://github.com/localsend/localsend/blob/HEAD/LICENSE) |
 | [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solution. | [AGPL-3.0](https://github.com/immich-app/immich/blob/HEAD/LICENSE) |
 | [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | Local-first desktop workspace coordinating AI agents for research, writing, coding, and documents. | [MIT](https://github.com/Orkas-AI/Orkas/blob/main/LICENSE) |
+| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | Lightweight native peer-to-peer remote desktop host for macOS, Windows, and Linux (Wayland) streaming over Tailscale and LAN to any browser. | [AGPL-3.0](https://github.com/LewisOrton/tailremote/blob/HEAD/LICENSE) |
 
 ## License
 
